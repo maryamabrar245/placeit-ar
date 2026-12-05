@@ -1,0 +1,10 @@
+{
+  "name": "PLACEIT AR",
+  "description": "Camera-first augmented reality studio for placing, scaling, and arranging 3D furniture, lighting, plants, and decor directly in your surroundings.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
